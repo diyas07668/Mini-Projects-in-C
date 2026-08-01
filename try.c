@@ -32,6 +32,10 @@ int main() {
     printf("%3d\n", num2);
     printf("%3d\n", num3);
     // prints 1, 10, and 100 with a width of 3
+    // "%-d" = left-justified
+    // "%+d" = shows the sign (positive or negative)
+    // "%0d" = pads with leading/trailing zeros
+
 
     return 0;
 }
