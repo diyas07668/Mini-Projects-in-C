@@ -22,6 +22,7 @@ int main() {
     printf("%lf\n", pi); // %lf is used for double-precision decimal numbers
     printf("%c\n", currency); // %c is used for single characters
     printf("%s\n", name); // %s is used for strings
+    printf("That's all folks!\n"); // prints a string literal
 
     return 0;
 }
