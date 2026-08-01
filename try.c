@@ -24,6 +24,15 @@ int main() {
     printf("%s\n", name); // %s is used for strings
     printf("That's all folks!\n"); // prints a string literal
 
+    int num1 = 1;
+    int num2 = 10;
+    int num3 = 100;
+
+    printf("%3d\n", num1);
+    printf("%3d\n", num2);
+    printf("%3d\n", num3);
+    // prints 1, 10, and 100 with a width of 3
+
     return 0;
 }
 
