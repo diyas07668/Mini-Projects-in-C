@@ -36,7 +36,16 @@ int main() {
     // "%+d" = shows the sign (positive or negative)
     // "%0d" = pads with leading/trailing zeros
 
+    float price1 = 1.50;
+    float price2 = 12.99;
+    float price3 = -100.00;
 
+    printf("%+6.2f\n", price1); 
+    printf("%+6.2f\n", price2);
+    printf("%+6.2f\n", price3);
+    // %.2f = prints the float with 2 decimal places
+    // %+6.2f = prints the float with a width of 6, 2 decimal places, and shows the sign
+    
     return 0;
 }
 
