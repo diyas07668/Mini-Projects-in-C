@@ -25,3 +25,5 @@ int main() {
 
     return 0;
 }
+
+// This code demonstrates the use of different data types in C and how to print them using format specifiers.
