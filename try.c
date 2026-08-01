@@ -45,7 +45,14 @@ int main() {
     printf("%+6.2f\n", price3);
     // %.2f = prints the float with 2 decimal places
     // %+6.2f = prints the float with a width of 6, 2 decimal places, and shows the sign
-    
+
+    int x = 5;
+    int y = 2;
+    int z = 0;
+
+    z = x + y;
+    printf("%d", z);
+
     return 0;
 }
 
