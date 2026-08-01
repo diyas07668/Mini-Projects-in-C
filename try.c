@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <stdbool.h>
+
+// int = whoe numbers
+// float = single-precision decimal number
+// double = double-precision decimal number
+// char = single character
+// char[] = array of characters (string)
+// bool = true or false
+
+// format specifier = tokens with % + character for data type and optional modifier 
+
+int main() {
+    int age = 18;
+    float price = 20.99;
+    double pi = 3.141592653589793;
+    char currency = '$';
+    char name[] = "Jane Doe";
+
+    printf("%d\n", age); // %d is used for integers
+    printf("%f\n", price); // %f is used for single-precision decimal numbers
+    printf("%lf\n", pi); // %lf is used for double-precision decimal numbers
+    printf("%c\n", currency); // %c is used for single characters
+    printf("%s\n", name); // %s is used for strings
+
+    return 0;
+}
